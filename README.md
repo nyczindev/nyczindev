@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Nycollas!
 
-<!--
-**nyczindev/nyczindev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Atualmente aprendendo **Python**, **HTML** e **CSS**  
+🎯 Buscando minha primeira oportunidade como **Jovem Aprendiz** na área de tecnologia  
+📚 Sempre aberto a aprender e melhorar minhas habilidades
 
-Here are some ideas to get you started:
+# 🚀 Tecnologias que estou estudando:
+- Python
+- HTML5
+- CSS3
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 📬 Como me encontrar:
+- LinkedIn: [Nycollas Souza](https://www.linkedin.com/in/nycollas-souza)
+- Email: souznycollas@gmail.com
