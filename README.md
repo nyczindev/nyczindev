@@ -12,3 +12,13 @@
 # 📬 Como me encontrar:
 - LinkedIn: [Nycollas Souza](https://www.linkedin.com/in/nycollas-souza)
 - Email: souznycollas@gmail.com
+
+# 🗂️ Projetos Iniciais
+
+# Downloads Organizer (Python)
+Script que organiza automaticamente a pasta Downloads por tipo de arquivo (imagens, vídeos, documentos, etc.), resolvendo conflitos de nomes.
+
+**Como usar:**
+```bash
+python organizer.py --dry  # Teste sem mover arquivos
+python organizer.py         # Executa de verdade
