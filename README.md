@@ -15,8 +15,11 @@
 
 # 🗂️ Projetos Iniciais
 
-# Downloads Organizer (Python)
+## Downloads Organizer (Python)
 Script que organiza automaticamente a pasta Downloads por tipo de arquivo (imagens, vídeos, documentos, etc.), resolvendo conflitos de nomes.
+
+**Como baixar:**  
+[Baixe o script aqui](https://github.com/nyczindev/nyczindev/blob/main/organizer.py)
 
 **Como usar:**
 ```bash
