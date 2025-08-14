@@ -1,3 +1,5 @@
+🌐 [English](README_EN.md)
+
 # 👋 Olá, eu sou o Nycollas!
 
 💻 Atualmente aprendendo **Python**, **HTML** e **CSS**  
