@@ -5,7 +5,7 @@
 **Estudante de ADS 🇧🇷 | Aspirante a desenvolvedor | Python, HTML/CSS/JS e FastAPI**
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** — entrando
-no 3º período em 2027 — e aspirante a desenvolvedor, do Brasil. Estou
+no 3º período em 2027, na Afya Unigranrio — e aspirante a desenvolvedor, do Brasil. Estou
 construindo minha base
 em programação com projetos práticos — daqueles que resolvem um problema
 de verdade e que eu consigo explicar linha por linha.
@@ -46,7 +46,7 @@ sem mover nada.
 
 ## 📚 Estudando agora
 
-- Faculdade de ADS (Análise e Desenvolvimento de Sistemas) — 3º período em 2027
+- Faculdade de ADS (Análise e Desenvolvimento de Sistemas) na Afya Unigranrio — 3º período em 2027
 
 - Aprofundar Python (funções, módulos, testes) e boas práticas de código
 - Fundamentos da web: HTML semântico, CSS responsivo e JavaScript
