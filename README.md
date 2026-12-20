@@ -2,9 +2,11 @@
 
 # Olá, eu sou o Nycollas 👋
 
-**Aspirante a desenvolvedor 🇧🇷 | Python, HTML/CSS/JS e FastAPI | buscando a primeira oportunidade em tech**
+**Estudante de ADS 🇧🇷 | Aspirante a desenvolvedor | Python, HTML/CSS/JS e FastAPI**
 
-Sou aspirante a desenvolvedor, do Brasil, e estou construindo minha base
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** — entrando
+no 3º período em 2027 — e aspirante a desenvolvedor, do Brasil. Estou
+construindo minha base
 em programação com projetos práticos — daqueles que resolvem um problema
 de verdade e que eu consigo explicar linha por linha.
 
@@ -43,6 +45,8 @@ inglês, resolvendo conflitos de nomes e com modo `--dry` para testar
 sem mover nada.
 
 ## 📚 Estudando agora
+
+- Faculdade de ADS (Análise e Desenvolvimento de Sistemas) — 3º período em 2027
 
 - Aprofundar Python (funções, módulos, testes) e boas práticas de código
 - Fundamentos da web: HTML semântico, CSS responsivo e JavaScript
