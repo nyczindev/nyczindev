@@ -2,9 +2,11 @@
 
 # Hi, I'm Nycollas 👋
 
-**Aspiring developer 🇧🇷 | Python, HTML/CSS/JS and FastAPI | looking for my first opportunity in tech**
+**ADS student 🇧🇷 | Aspiring developer | Python, HTML/CSS/JS and FastAPI**
 
-I'm an aspiring developer from Brazil, building my programming foundation
+I'm a **Systems Analysis and Development (ADS)** student — entering my
+3rd term in 2027 — and an aspiring developer from Brazil, building my
+programming foundation
 with practical projects — the kind that solve a real problem and that I
 can explain line by line.
 
@@ -42,6 +44,8 @@ handling name conflicts and with a `--dry` mode to preview without
 moving anything.
 
 ## 📚 Currently studying
+
+- ADS degree (Systems Analysis and Development) — 3rd term in 2027
 
 - Going deeper in Python (functions, modules, tests) and code best practices
 - Web fundamentals: semantic HTML, responsive CSS and JavaScript
