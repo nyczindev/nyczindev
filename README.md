@@ -1,29 +1,55 @@
 🌐 [English](README_EN.md)
 
-# 👋 Olá, eu sou o Nycollas!
+# Olá, eu sou o Nycollas 👋
 
-💻 Atualmente aprendendo **Python**, **HTML** e **CSS**  
-🎯 Buscando minha primeira oportunidade como **Jovem Aprendiz** na área de tecnologia  
-📚 Sempre aberto a aprender e melhorar minhas habilidades
+**Aspirante a desenvolvedor 🇧🇷 | Python, HTML/CSS/JS e FastAPI | buscando a primeira oportunidade em tech**
 
-# 🚀 Tecnologias que estou estudando:
-- Python
-- HTML5
-- CSS3
+Sou aspirante a desenvolvedor, do Brasil, e estou construindo minha base
+em programação com projetos práticos — daqueles que resolvem um problema
+de verdade e que eu consigo explicar linha por linha.
 
-# 📬 Como me encontrar:
+Estou em busca da minha **primeira oportunidade na área de tecnologia**
+(estágio, jovem aprendiz ou vaga júnior) e uso este GitHub para mostrar
+o que venho aprendendo e construindo.
+
+## 🛠️ Tecnologias que estou praticando
+
+- **Python** — scripts, CLI, testes automatizados e APIs
+- **HTML, CSS e JavaScript** — páginas e apps web sem framework
+- **FastAPI + SQLite** — APIs REST com validação de dados
+- **Git e GitHub** — versionamento e organização dos projetos
+
+## 📌 Projetos em destaque
+
+### 🗓️ [Calendário de Conteúdo](https://github.com/nyczindev/calendario-de-conteudo)
+App web em HTML/CSS/JavaScript puro para pequenos negócios planejarem
+posts: CRUD completo, filtros, busca, copiar legenda e salvamento no
+navegador (`localStorage`), com backup em JSON.
+
+### ✅ [API de Tarefas](https://github.com/nyczindev/api-de-tarefas)
+API REST com FastAPI + SQLite: CRUD de tarefas, filtro por status,
+validação com Pydantic, documentação automática em `/docs` e testes
+com `pytest`.
+
+### 💰 [Controle Financeiro Pessoal](https://github.com/nyczindev/controle-financeiro-pessoal)
+CLI em Python (só biblioteca padrão) para registrar receitas e despesas,
+ver o resumo do mês por categoria e exportar para CSV. Com testes
+automatizados em `unittest`.
+
+### 🗂️ [Downloads Organizer](https://github.com/nyczindev/downloads-organizer)
+Meu primeiro script em Python: organiza automaticamente a pasta Downloads
+por tipo de arquivo (imagens, vídeos, documentos etc.), em português ou
+inglês, resolvendo conflitos de nomes e com modo `--dry` para testar
+sem mover nada.
+
+## 📚 Estudando agora
+
+- Aprofundar Python (funções, módulos, testes) e boas práticas de código
+- Fundamentos da web: HTML semântico, CSS responsivo e JavaScript
+- Como APIs funcionam por dentro: HTTP, JSON e banco de dados
+- Git no dia a dia: commits claros e READMEs bem escritos
+
+## 📫 Contato
+
 - LinkedIn: [Nycollas Souza](https://www.linkedin.com/in/nycollas-souza)
-- Email: souznycollas@gmail.com
-
-# 🗂️ Projetos Iniciais
-
-## Downloads Organizer (Python)
-Script que organiza automaticamente a pasta Downloads por tipo de arquivo (imagens, vídeos, documentos, etc.), resolvendo conflitos de nomes.
-
-**Como baixar:**  
-[Baixe o script aqui](https://github.com/nyczindev/nyczindev/blob/main/organizer.py)
-
-**Como usar:**
-```bash
-python organizer.py --dry  # Teste sem mover arquivos
-python organizer.py         # Executa de verdade
+- E-mail: souznycollas@gmail.com
