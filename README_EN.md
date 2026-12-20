@@ -5,7 +5,7 @@
 **ADS student 🇧🇷 | Aspiring developer | Python, HTML/CSS/JS and FastAPI**
 
 I'm a **Systems Analysis and Development (ADS)** student — entering my
-3rd term in 2027 — and an aspiring developer from Brazil, building my
+3rd term in 2027 at Afya Unigranrio — and an aspiring developer from Brazil, building my
 programming foundation
 with practical projects — the kind that solve a real problem and that I
 can explain line by line.
@@ -45,7 +45,7 @@ moving anything.
 
 ## 📚 Currently studying
 
-- ADS degree (Systems Analysis and Development) — 3rd term in 2027
+- ADS degree (Systems Analysis and Development) at Afya Unigranrio — 3rd term in 2027
 
 - Going deeper in Python (functions, modules, tests) and code best practices
 - Web fundamentals: semantic HTML, responsive CSS and JavaScript
