@@ -21,7 +21,7 @@ o que venho aprendendo e construindo.
 
 ## 📌 Projetos em destaque
 
-### 🗓️ [Calendário de Conteúdo](https://github.com/nyczindev/calendario-de-conteudo)
+### 🗓️ [Calendário de Conteúdo](https://github.com/nyczindev/calendario-de-conteudo) · [Demo ao vivo](https://nyczindev.github.io/calendario-de-conteudo/)
 App web em HTML/CSS/JavaScript puro para pequenos negócios planejarem
 posts: CRUD completo, filtros, busca, copiar legenda e salvamento no
 navegador (`localStorage`), com backup em JSON.
