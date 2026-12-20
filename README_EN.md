@@ -21,7 +21,7 @@ I've been learning and building.
 
 ## 📌 Featured projects
 
-### 🗓️ [Content Calendar](https://github.com/nyczindev/calendario-de-conteudo)
+### 🗓️ [Content Calendar](https://github.com/nyczindev/calendario-de-conteudo) · [Live demo](https://nyczindev.github.io/calendario-de-conteudo/)
 Web app in plain HTML/CSS/JavaScript for small businesses to plan social
 media posts: full CRUD, filters, search, copy-caption button and browser
 storage (`localStorage`), with JSON backup.
