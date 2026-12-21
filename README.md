@@ -1,59 +1,33 @@
 🌐 [English](README_EN.md)
 
-# Olá, eu sou o Nycollas 👋
+# Oi, eu sou o Nycollas 👋
 
-**Estudante de ADS 🇧🇷 | Aspirante a desenvolvedor | Python, HTML/CSS/JS e FastAPI**
+Estudante de ADS na Afya Unigranrio (3º período em 2027), de Belford Roxo/RJ.
+Estou buscando minha primeira oportunidade como desenvolvedor — estágio ou
+júnior, remoto — e este GitHub é onde eu mostro o que sei fazer de verdade:
+projeto que roda, com teste, README e release pra baixar.
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** — entrando
-no 3º período em 2027, na Afya Unigranrio — e aspirante a desenvolvedor, do Brasil. Estou
-construindo minha base
-em programação com projetos práticos — daqueles que resolvem um problema
-de verdade e que eu consigo explicar linha por linha.
+Minha stack hoje: **Python** (CLI, APIs com FastAPI, testes), **HTML/CSS/JS**
+sem framework e **SQLite**. Uso IA como ferramenta no dia a dia, mas tudo que
+está aqui eu revisei, testei e consigo explicar — inclusive as limitações,
+que estão escritas no README de cada projeto.
 
-Estou em busca da minha **primeira oportunidade na área de tecnologia**
-(estágio, jovem aprendiz ou vaga júnior) e uso este GitHub para mostrar
-o que venho aprendendo e construindo.
+## Comece por aqui
 
-## 🛠️ Tecnologias que estou praticando
+- 🗓️ **[Calendário de Conteúdo](https://github.com/nyczindev/calendario-de-conteudo)** ([demo ao vivo](https://nyczindev.github.io/calendario-de-conteudo/)) — app web pra pequeno negócio planejar posts. Sem framework de propósito: quis dominar DOM, eventos e `localStorage` antes de pular pra biblioteca.
+- ✅ **[API de Tarefas](https://github.com/nyczindev/api-de-tarefas)** — API REST com FastAPI + SQLite, CRUD completo, PATCH parcial, busca e paginação. 13 testes com pytest e CI no GitHub Actions.
+- 💰 **[Controle Financeiro Pessoal](https://github.com/nyczindev/controle-financeiro-pessoal)** — CLI em Python só com biblioteca padrão: receitas, despesas, resumo do mês/ano, busca e exportação CSV. 18 testes.
+- 🗂️ **[Downloads Organizer](https://github.com/nyczindev/downloads-organizer)** — meu primeiro script: organiza a pasta Downloads por tipo de arquivo, em PT/EN, sem nunca sobrescrever nada. 16 testes.
 
-- **Python** — scripts, CLI, testes automatizados e APIs
-- **HTML, CSS e JavaScript** — páginas e apps web sem framework
-- **FastAPI + SQLite** — APIs REST com validação de dados
-- **Git e GitHub** — versionamento e organização dos projetos
+## Open source
 
-## 📌 Projetos em destaque
+Comecei a contribuir em projetos de outras pessoas — revisão de tradução
+pt-BR, por enquanto: [church4christ#115](https://github.com/leveo/church4christ/pull/115).
+Quero chegar nos bugfixes com teste.
 
-### 🗓️ [Calendário de Conteúdo](https://github.com/nyczindev/calendario-de-conteudo) · [Demo ao vivo](https://nyczindev.github.io/calendario-de-conteudo/)
-App web em HTML/CSS/JavaScript puro para pequenos negócios planejarem
-posts: CRUD completo, filtros, busca, copiar legenda e salvamento no
-navegador (`localStorage`), com backup em JSON.
+## Contato
 
-### ✅ [API de Tarefas](https://github.com/nyczindev/api-de-tarefas)
-API REST com FastAPI + SQLite: CRUD de tarefas, filtro por status,
-validação com Pydantic, documentação automática em `/docs` e testes
-com `pytest`.
-
-### 💰 [Controle Financeiro Pessoal](https://github.com/nyczindev/controle-financeiro-pessoal)
-CLI em Python (só biblioteca padrão) para registrar receitas e despesas,
-ver o resumo do mês por categoria e exportar para CSV. Com testes
-automatizados em `unittest`.
-
-### 🗂️ [Downloads Organizer](https://github.com/nyczindev/downloads-organizer)
-Meu primeiro script em Python: organiza automaticamente a pasta Downloads
-por tipo de arquivo (imagens, vídeos, documentos etc.), em português ou
-inglês, resolvendo conflitos de nomes e com modo `--dry` para testar
-sem mover nada.
-
-## 📚 Estudando agora
-
-- Faculdade de ADS (Análise e Desenvolvimento de Sistemas) na Afya Unigranrio — 3º período em 2027
-
-- Aprofundar Python (funções, módulos, testes) e boas práticas de código
-- Fundamentos da web: HTML semântico, CSS responsivo e JavaScript
-- Como APIs funcionam por dentro: HTTP, JSON e banco de dados
-- Git no dia a dia: commits claros e READMEs bem escritos
-
-## 📫 Contato
-
-- LinkedIn: [Nycollas Souza](https://www.linkedin.com/in/nycollas-souza)
+- LinkedIn: [linkedin.com/in/nycollas-souza](https://www.linkedin.com/in/nycollas-souza)
 - E-mail: souznycollas@gmail.com
+
+*ADS student from Brazil looking for a first remote dev internship/junior role — Python, FastAPI and vanilla HTML/CSS/JS. Projects above all run, are tested and have releases.*
