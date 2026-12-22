@@ -15,9 +15,9 @@ que estão escritas no README de cada projeto.
 ## Comece por aqui
 
 - 🗓️ **[Calendário de Conteúdo](https://github.com/nyczindev/calendario-de-conteudo)** ([demo ao vivo](https://nyczindev.github.io/calendario-de-conteudo/)) — app web pra pequeno negócio planejar posts. Sem framework de propósito: quis dominar DOM, eventos e `localStorage` antes de pular pra biblioteca.
-- ✅ **[API de Tarefas](https://github.com/nyczindev/api-de-tarefas)** — API REST com FastAPI + SQLite, CRUD completo, PATCH parcial, busca e paginação. 14 testes com pytest e CI no GitHub Actions.
-- 💰 **[Controle Financeiro Pessoal](https://github.com/nyczindev/controle-financeiro-pessoal)** — CLI em Python só com biblioteca padrão: receitas, despesas, resumo do mês/ano, busca e exportação CSV. 19 testes.
-- 🗂️ **[Downloads Organizer](https://github.com/nyczindev/downloads-organizer)** — meu primeiro script: organiza a pasta Downloads por tipo de arquivo, em PT/EN, sem nunca sobrescrever nada. 17 testes.
+- ✅ **[API de Tarefas](https://github.com/nyczindev/api-de-tarefas)** — API REST com FastAPI + SQLite, CRUD completo, PATCH parcial, busca e paginação. 16 testes com pytest e CI no GitHub Actions.
+- 💰 **[Controle Financeiro Pessoal](https://github.com/nyczindev/controle-financeiro-pessoal)** — CLI em Python só com biblioteca padrão: receitas, despesas, resumo do mês/ano, busca e exportação CSV. 20 testes.
+- 🗂️ **[Downloads Organizer](https://github.com/nyczindev/downloads-organizer)** — meu primeiro script: organiza a pasta Downloads por tipo de arquivo, em PT/EN, sem nunca sobrescrever nada. 18 testes.
 
 ## Open source
 
