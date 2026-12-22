@@ -16,9 +16,9 @@ it — including the limitations, which are written in each project's README.
 ## Start here
 
 - 🗓️ **[Content Calendar](https://github.com/nyczindev/calendario-de-conteudo)** ([live demo](https://nyczindev.github.io/calendario-de-conteudo/)) — web app for small businesses to plan social media posts. No framework on purpose: I wanted to master DOM, events and `localStorage` first.
-- ✅ **[Task API](https://github.com/nyczindev/api-de-tarefas)** — REST API with FastAPI + SQLite, full CRUD, partial PATCH, search and pagination. 19 pytest tests, CI on GitHub Actions.
-- 💰 **[Personal Finance Tracker](https://github.com/nyczindev/controle-financeiro-pessoal)** — Python CLI using only the standard library: income, expenses, monthly/yearly summaries, search and CSV export. 30 tests.
-- 🗂️ **[Downloads Organizer](https://github.com/nyczindev/downloads-organizer)** — my first script: organizes the Downloads folder by file type, in PT/EN, never overwriting anything. 24 tests.
+- ✅ **[Task API](https://github.com/nyczindev/api-de-tarefas)** — REST API with FastAPI + SQLite, full CRUD, partial PATCH, search and pagination. 24 pytest tests, CI on GitHub Actions.
+- 💰 **[Personal Finance Tracker](https://github.com/nyczindev/controle-financeiro-pessoal)** — Python CLI using only the standard library: income, expenses, monthly/yearly summaries, search and CSV export. 38 tests.
+- 🗂️ **[Downloads Organizer](https://github.com/nyczindev/downloads-organizer)** — my first script: organizes the Downloads folder by file type, in PT/EN, never overwriting anything. 27 tests.
 
 ## Open source
 
