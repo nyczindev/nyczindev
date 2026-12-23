@@ -21,9 +21,9 @@ que estão escritas no README de cada projeto.
 
 ## Open source
 
-Comecei a contribuir em projetos de outras pessoas — revisão de tradução
-pt-BR, por enquanto: [church4christ#115](https://github.com/leveo/church4christ/pull/115).
-Quero chegar nos bugfixes com teste.
+Comecei a contribuir em projetos de outras pessoas — revisão de tradução pt-BR [church4christ#115](https://github.com/leveo/church4christ/pull/115) e código com testes no scanner do Aletheore [Aletheore#2051](https://github.com/Aletheore/Aletheore/pull/2051), os dois mergeados. Também tenho um PR de documentação aberto no SymPy [sympy#31944](https://github.com/sympy/sympy/pull/31944).
+
+Quero seguir para bugfixes com teste.
 
 ## Contato
 
