@@ -31,3 +31,9 @@ Quero seguir para bugfixes com teste.
 - E-mail: souznycollas@gmail.com
 
 *ADS student from Brazil looking for a first remote or hybrid dev internship/junior role — Python, FastAPI and vanilla HTML/CSS/JS. Projects above all run, are tested and have releases.*
+
+
+## Estatísticas
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=nyczindev&show_icons=true&theme=tokyonight&hide_border=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=nyczindev&layout=compact&theme=tokyonight&hide_border=true)
