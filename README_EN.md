@@ -22,8 +22,8 @@ it — including the limitations, which are written in each project's README.
 
 ## Open source
 
-I've started contributing to other people's projects — pt-BR translation
-review so far: [church4christ#115](https://github.com/leveo/church4christ/pull/115).
+I've started contributing to other people's projects — pt-BR translation review [church4christ#115](https://github.com/leveo/church4christ/pull/115) and tested code in the Aletheore scanner [Aletheore#2051](https://github.com/Aletheore/Aletheore/pull/2051), both merged. I also have an open documentation PR in SymPy [sympy#31944](https://github.com/sympy/sympy/pull/31944).
+
 
 ## Contact
 
