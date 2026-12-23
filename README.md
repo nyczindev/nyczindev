@@ -4,7 +4,7 @@
 
 Estudante de ADS na Afya Unigranrio (3º período em 2027), de Belford Roxo/RJ.
 Estou buscando minha primeira oportunidade como desenvolvedor — estágio ou
-júnior, remoto — e este GitHub é onde eu mostro o que sei fazer de verdade:
+júnior, remoto ou híbrido perto de Belford Roxo — e este GitHub é onde eu mostro o que sei fazer de verdade:
 projeto que roda, com teste, README e release pra baixar.
 
 Minha stack hoje: **Python** (CLI, APIs com FastAPI, testes), **HTML/CSS/JS**
@@ -30,4 +30,4 @@ Quero seguir para bugfixes com teste.
 - LinkedIn: [linkedin.com/in/nycollas-souza](https://www.linkedin.com/in/nycollas-souza)
 - E-mail: souznycollas@gmail.com
 
-*ADS student from Brazil looking for a first remote dev internship/junior role — Python, FastAPI and vanilla HTML/CSS/JS. Projects above all run, are tested and have releases.*
+*ADS student from Brazil looking for a first remote or hybrid dev internship/junior role — Python, FastAPI and vanilla HTML/CSS/JS. Projects above all run, are tested and have releases.*
