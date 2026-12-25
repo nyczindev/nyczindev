@@ -49,7 +49,7 @@ paginação. 24 testes com pytest e CI no GitHub Actions.
 ### 💰 Controle Financeiro Pessoal
 
 CLI em Python só com biblioteca padrão: receitas, despesas, resumo do
-mês/ano, busca e exportação CSV. 38 testes.
+mês/ano, busca e exportação CSV. 39 testes.
 
 **[Código](https://github.com/nyczindev/controle-financeiro-pessoal)**
 
@@ -61,7 +61,7 @@ mês/ano, busca e exportação CSV. 38 testes.
 ### 🗂️ Downloads Organizer
 
 Meu primeiro script: organiza a pasta Downloads por tipo de arquivo,
-em PT/EN, sem nunca sobrescrever nada. 27 testes.
+em PT/EN, sem nunca sobrescrever nada. 30 testes.
 
 **[Código](https://github.com/nyczindev/downloads-organizer)**
 
