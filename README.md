@@ -14,6 +14,8 @@ sem framework e **SQLite**. Uso IA como ferramenta no dia a dia, mas tudo que
 está aqui eu revisei, testei e consigo explicar — inclusive as limitações,
 que estão escritas no README de cada projeto.
 
+<p align="left"><img src="https://skillicons.dev/icons?i=py,fastapi,js,html,css,git,github,docker,sqlite&theme=dark" alt="Python, FastAPI, JavaScript, HTML, CSS, Git, GitHub, Docker e SQLite" height="42"></p>
+
 ## 02 · Projetos
 
 <table>
@@ -69,11 +71,25 @@ em PT/EN, sem nunca sobrescrever nada. 30 testes.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🛒 Mini E-commerce API
+
+Loja demonstrativa em FastAPI + SQLite: cadastro com senha hasheada,
+catálogo, carrinho, pedidos e checkout simulado. 8 testes e CI.
+
+**[Código](https://github.com/nyczindev/mini-ecommerce-api)**
+
+`Python` `FastAPI` `SQLite` `Docker`
+
+</td>
+</tr>
 </table>
 
 ## 03 · Open source
 
-Comecei a contribuir em projetos de outras pessoas — revisão de tradução pt-BR [church4christ#115](https://github.com/leveo/church4christ/pull/115) e código com testes no scanner do Aletheore [Aletheore#2051](https://github.com/Aletheore/Aletheore/pull/2051), e documentação de método de trabalho no [muse-skills#1](https://github.com/Hanaijou/muse-skills/pull/1), todos mergeados. Também tenho um PR de documentação aberto no SymPy [sympy#31944](https://github.com/sympy/sympy/pull/31944).
+Comecei a contribuir em projetos de outras pessoas — revisão de tradução pt-BR [church4christ#115](https://github.com/leveo/church4christ/pull/115) e código com testes no scanner do Aletheore [Aletheore#2051](https://github.com/Aletheore/Aletheore/pull/2051), e documentação de método de trabalho no [muse-skills#1](https://github.com/Hanaijou/muse-skills/pull/1), e o compartilhamento da busca do Chrome entre scripts de E2E no [Aletheore#2137](https://github.com/Aletheore/Aletheore/pull/2137), todos mergeados. Também tenho um PR de documentação aberto no SymPy [sympy#31944](https://github.com/sympy/sympy/pull/31944).
 
 Quero seguir para bugfixes com teste.
 
